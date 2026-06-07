@@ -1,0 +1,1 @@
+# gs.pensamento_computacional
